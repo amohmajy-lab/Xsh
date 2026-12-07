@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4a3a7c">
+<meta name="description" content="السيرة النبوية - المستوى الأول: ملخصات مبسطة ومخططات شجرية واختبارات">
+<title>السيرة النبوية - المستوى الأول</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#4a3a7c;--s:#d9d1ee;--gold:#b8953f;--bg:#f7f5fb;--card:#fff;--tx:#1d1a2b;--ac:#27306b}
+@media(prefers-color-scheme:dark){:root{--bg:#14111f;--card:#1e1a2e;--tx:#eee;--ac:#c4b5f2}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Amiri,serif;font-size:19px;line-height:1.9}
+header{background:var(--g);color:#fff;text-align:center;padding:calc(12px + env(safe-area-inset-top,0px)) 12px 12px;border-bottom:4px solid var(--gold)}
+header a{color:#fff;text-decoration:none;font-size:25px;font-weight:700}
+main{max-width:680px;margin:auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--gold);border-radius:14px;padding:16px;margin:12px 0}
+h1{color:var(--ac);text-align:center;margin:8px 0;font-size:28px}
+h2{background:var(--s);color:#27306b;text-align:center;border-radius:6px;width:max-content;margin:24px auto 8px;padding:0 28px;font-size:23px}
+.small{font-size:16px;opacity:.75;text-align:center}
+button,.btn{font:inherit;display:block;width:100%;padding:10px;margin:8px 0;border-radius:10px;border:1px solid var(--gold);background:var(--card);color:var(--tx);cursor:pointer;text-align:center;text-decoration:none}
+.primary{background:var(--g);color:#fff}
+.row{display:flex;gap:8px}.row>*{flex:1}
+input{font:inherit;width:100%;padding:10px;border-radius:10px;border:1px solid var(--gold);background:var(--card);color:var(--tx)}
+.item{display:flex;gap:12px;align-items:center;color:inherit;text-decoration:none}
+.num{min-width:46px;height:46px;border-radius:12px;background:var(--g);color:#fff;display:grid;place-items:center}
+.ok{background:#1d7a42!important;color:#fff}.no{background:#a83232!important;color:#fff}
+.pts{margin:0;padding:0 22px}.pts li{margin:6px 0}
+.media{margin:12px 0;border-radius:12px;overflow:hidden}
+.media img,.media iframe{width:100%;display:block;border:0;border-radius:12px;aspect-ratio:16/9;object-fit:cover;background:#000}
+.media video{width:100%;display:block;border-radius:12px;max-height:80vh;object-fit:contain;background:#000}
+
+.w{cursor:pointer}.hasn{background:#f4e2a8;color:#1d1a2b;border-bottom:2px solid var(--gold);border-radius:4px}
+.npop{position:absolute;z-index:70;background:var(--card);color:var(--tx);border:2px solid var(--gold);border-radius:12px;padding:10px;box-shadow:0 6px 20px #0005;font-size:17px}
+.npop textarea{width:100%;font:inherit;border:1px solid var(--gold);border-radius:8px;padding:8px;background:var(--bg);color:var(--tx);margin-top:6px}
+.npop .row button{margin:6px 0 0}
+.tree{width:100%;height:auto;display:block;font-family:inherit}
+.ph{border:2px dashed var(--gold);border-radius:12px;padding:14px;text-align:center;font-size:16px;opacity:.85}
+/* ===== المخططات الشجرية ===== */
+.mapbox{background:#fffdfb;color:#4a2c2a;border:1px solid var(--gold);border-radius:14px;margin:12px 0;overflow:hidden;--ln:#5c3d34}
+.mapbox .mt{background:#f3ece4;color:#6b4a3f;text-align:center;font-weight:700;font-size:16px;padding:2px 8px;border-bottom:1px solid #e7dccf}
+.mtools{display:flex;gap:6px;justify-content:center;margin:8px 0}
+.mtools button{width:auto;display:inline-block;margin:0;padding:2px 16px;font-size:17px}
+.mscroll{overflow:auto;-webkit-overflow-scrolling:touch;direction:ltr;padding:10px 0}
+.mz{width:max-content;min-width:100%;margin:0 auto;padding:4px 12px 10px;zoom:var(--z,1);display:flex;justify-content:center}
+.tr,.tr ul{direction:ltr}
+.tr ul{display:flex;justify-content:center;padding:18px 0 0;margin:0;list-style:none;position:relative}
+.tr.top{padding:0;margin:0;list-style:none;display:flex;justify-content:center;position:relative}
+.tr li{position:relative;padding:18px 5px 0;display:flex;flex-direction:column;align-items:center;list-style:none}
+.tr.top>li{padding-top:18px}
+.tr li::before,.tr li::after{content:'';position:absolute;top:0;right:50%;width:50%;height:18px;border-top:1.5px solid var(--ln)}
+.tr li::after{right:auto;left:50%;border-left:1.5px solid var(--ln)}
+.tr li:only-child::before,.tr li:only-child::after{display:none}
+.tr li:only-child,.tr.top>li:only-child{padding-top:0}
+.tr li:first-child::before,.tr li:last-child::after{border:0 none}
+.tr li:last-child::before{border-right:1.5px solid var(--ln);border-radius:0 7px 0 0}
+.tr li:first-child::after{border-radius:7px 0 0 0}
+.tr li>ul::before{content:'';position:absolute;top:0;left:50%;border-left:1.5px solid var(--ln);height:18px}
+.bx{direction:rtl;display:flex;flex-direction:column;align-items:center;max-width:8.8em;min-width:2.6em;font-size:15.5px;line-height:1.75;color:#4a2c2a;font-weight:700;text-align:center}
+.pl{display:inline-block;padding:0 13px;border-radius:15px;line-height:1.7;margin:1px 0;font-weight:700}
+.p-r{background:#d1584f;color:#fff}.p-y{background:#f6d44a;color:#5a3b00}.p-p{background:#fbd3d6;color:#a33a3a}
+.p-m{background:#dff3ec;color:#2f4a40}.p-b{background:#d3e6fb;color:#1d4e89}.p-v{background:#e6dcfa;color:#4b2f8a}
+.p-o{background:#ffe1bd;color:#8a4a00}.p-g{background:#d6f0d3;color:#256029}.p-t{background:none;color:#a5483f;padding:0 4px}
+.mapbox.full{position:fixed;inset:0;z-index:60;border-radius:0;margin:0;overflow:auto;border:0}
+.mapbox.full .mscroll{min-height:70vh}
+.mclose{display:none;position:sticky;top:0;right:0;z-index:2;width:auto;margin:6px;padding:2px 14px;float:right}
+.mapbox.full .mclose{display:block}
+</style>
+</head>
+<body>
+<header><a href="#/">السيرة النبوية</a></header>
+<main id="app"></main>
+<script>
+/* ============ المحتوى (المستوى الأول) ============
+ كل فقرة: pts نقاط مبسطة، terms معاني، map مخطط شجري [نوع، شارة، نص، أبناء]
+ img: مصفوفة مسارات صور | vid: رابط يوتيوب (11 حرف) أو mp4  — imgIdea/vidIdea اقتراحات للمحتوى */
+const S=[
+{n:1,title:'النسب الشريف',
+ pts:['هو محمد بن عبد الله بن عبد المطلب بن هاشم بن عبد مناف بن قُصيّ، من قبيلة قريش.',
+ 'أمه آمنة بنت وهب الزهرية القرشية.',
+ 'النسب المتفق عليه يصل إلى عدنان، ثم ينتهي إلى إسماعيل بن إبراهيم عليهما السلام.',
+ 'آباؤه كرام سادة، وأمهات آبائه من أرفع القبائل شرفاً، وكل زواج في نسبه كان شرعياً على أصول العرب.'],
+ terms:[['قريش','أشرف قبائل العرب، وفيها المكانة والشرف'],['الحجابة','خدمة الكعبة وسدانتها'],['السقاية والرفادة','سقي الحجاج وإطعامهم'],['الندوة','مجلس الشورى في قريش']],
+ map:[{t:'نسب النبي ﷺ',r:[['r','النسب الشريف','محمد ﷺ',[
+  ['y','من الأب','عبد الله',[['m','','عبد المطلب\nشيخ قريش',[['m','','هاشم',[['m','','عبد مناف',[['m','','قُصيّ\nالحجابة والسقاية',[['t','','…',[['p','قريش','فِهر',[['t','','…',[['b','','عدنان',[['g','','إسماعيل\nبن إبراهيم ﷺ',[]]]]]]]]]]]]]]]]]]]],
+  ['p','من الأم','آمنة بنت وهب',[['m','','الزهرية القرشية',[]]]]]]]}],
+ imgIdea:'شجرة نسب مرسومة بأسلوب كرتوني تنتهي بالكعبة، بدون رسم وجه النبي ﷺ',
+ vidIdea:'فيديو قصير (60-90 ثانية) بالذكاء الاصطناعي: شجرة تنمو وتُضاء عليها الأسماء من إسماعيل إلى محمد ﷺ، بدون موسيقى',
+ img:[],vid:'videos/nasab.mp4',
+ tree:1,
+ quiz:[['ما اسم أم النبي ﷺ؟','آمنة بنت وهب',['فاطمة بنت عمرو','حليمة السعدية','أم أيمن']],
+  ['من جد النبي ﷺ المباشر؟','عبد المطلب',['هاشم','عبد مناف','أبو طالب']],
+  ['إلى أي نبي ينتهي نسب النبي ﷺ؟','إسماعيل عليه السلام',['إسحاق عليه السلام','نوح عليه السلام','موسى عليه السلام']],
+  ['إلى أي قبيلة ينتمي النبي ﷺ؟','قريش',['الأوس','خزاعة','هذيل']]]},
+{n:2,title:'زواج عبد الله بآمنة وحملها',
+ pts:['كان عبد الله من أحب أولاد عبد المطلب إليه.',
+ 'تزوج آمنة بنت وهب وعمره ثماني عشرة سنة، وكانت من أفضل نساء قريش نسباً.',
+ 'حملت آمنة بالنبي ﷺ بعد الزواج.',
+ 'سافر عبد الله في تجارة إلى الشام، وتوفي في المدينة وهو راجع بعد الحمل بشهرين، ودُفن عند أخواله بني عدي بن النجار.'],
+ terms:[['بنو عدي بن النجار','أخوال عبد المطلب في المدينة'],['اليتيم','من فقد أباه قبل البلوغ، وكان النبي ﷺ يتيماً قبل ولادته']],
+ map:[{t:'زواج عبد الله وحمل آمنة',r:[['r','الأب','عبد الله\nبن عبد المطلب',[
+  ['y','الزواج','آمنة بنت وهب',[['m','','عمره ١٨ سنة\nمن أفضل نساء قريش',[]]]],
+  ['p','الحمل','حملت بالنبي ﷺ',[]],
+  ['b','السفر','تجارة إلى الشام',[['v','الوفاة','في المدينة\nبعد الحمل بشهرين',[['m','','دُفن عند أخواله\nبني عدي بن النجار',[]]]]]]]]]}],
+ imgIdea:'قافلة تجارية تسير نحو الشام عند الغروب، ثم نخيل المدينة (بدون وجوه)',
+ vidIdea:'فيديو قصير بالذكاء الاصطناعي: قافلة في الصحراء ثم لقطة لنخيل المدينة، تعليق مكتوب بدل الموسيقى',
+ img:[],vid:'videos/zawaj.mp4',
+ quiz:[['كم كان عمر عبد الله عند زواجه؟','ثماني عشرة سنة',['عشرين سنة','خمسة عشر سنة','ثلاثين سنة']],
+  ['متى توفي عبد الله؟','بعد الحمل بشهرين',['قبل الزواج','بعد الولادة بسنة','بعد الحمل بعام']],
+  ['أين توفي ودُفن عبد الله؟','المدينة',['مكة','الشام','الطائف']],
+  ['من أين كان راجعاً عبد الله حين توفي؟','الشام',['اليمن','الحبشة','العراق']]]},
+{n:3,title:'المولد الشريف',
+ pts:['وُلد ﷺ صبيحة يوم الإثنين، التاسع من ربيع الأول، الموافق ٢٠ أبريل سنة ٥٧١م (بتحقيق محمود باشا الفلكي).',
+ 'كان ذلك في السنة الأولى من حادثة الفيل.',
+ 'ولادته في دار أبي طالب بشعب بني هاشم، وكانت القابلة الشفاء أم عبد الرحمن بن عوف.',
+ 'فرح جده عبد المطلب وسمّاه «محمداً»، وكان اسماً غير شائع عند العرب.',
+ 'حاضنته أم أيمن بركة الحبشية، وأول من أرضعه ثويبة أمة عمه أبي لهب.'],
+ terms:[['عام الفيل','العام الذي جاء فيه أبرهة بجيشه لهدم الكعبة فأهلكه الله'],['الشِّعب','الطريق بين جبلين، ويقصد به مكان سكن بني هاشم في مكة'],['القابلة','المرأة التي تُساعد الأم عند الولادة'],['الحاضنة','من تتولى رعاية الطفل في صغره']],
+ map:[{t:'ميلاد النبي ﷺ',r:[['r','المولد','محمد ﷺ',[
+  ['y','اليوم','صبيحة الإثنين\n٩ ربيع الأول',[]],
+  ['p','التاريخ','٢٠ أبريل ٥٧١م\nعام الفيل',[]],
+  ['b','المكان','دار أبي طالب\nبشعب بني هاشم',[]],
+  ['g','الاسم','محمد\nسمّاه جده',[]],
+  ['o','من حوله','',[['t','القابلة','الشفاء',[]],['t','الحاضنة','أم أيمن',[]],['t','أول مرضعة','ثويبة',[]]]]]]]}],
+ imgIdea:'فجر على مكة القديمة والكعبة، وضوء هادئ فوق شعب بني هاشم (بدون تصوير النبي ﷺ)',
+ vidIdea:'فيديو قصير بالذكاء الاصطناعي: فجر مكة، حركة بطيئة نحو الكعبة، نص مكتوب «وُلد ﷺ عام الفيل» بدون موسيقى',
+ img:[],vid:'',
+ quiz:[['في أي يوم وُلد النبي ﷺ؟','الإثنين',['الجمعة','الخميس','السبت']],
+  ['من سمّى النبي ﷺ محمداً؟','جده عبد المطلب',['أبوه عبد الله','عمه أبو طالب','أمه آمنة']],
+  ['من أول من أرضعه؟','ثويبة',['حليمة السعدية','أم أيمن','الشفاء']],
+  ['ما العام الذي وُلد فيه ﷺ؟','عام الفيل',['عام الحزن','عام الفتح','عام الوفود']]]},
+{n:4,title:'الرضاعة في بني سعد',
+ pts:['كانت العرب تلتمس المراضع لأولادهم في البادية، لأنه أنجب للولد وأقوى للذهن والعزيمة.',
+ 'جاءت نسوة من بني سعد بن بكر يطلبن الرضّع، فكان النبي ﷺ من نصيب حليمة بنت أبي ذؤيب السعدية.',
+ 'زوجها أبو كبشة، وكانت قريش تنسب النبي ﷺ إليه استهزاءً فتقول: «ابن أبي كبشة».',
+ 'نزلت البركات على بيتهم مدة وجوده عندهم، وكانت تزيد على أربع سنوات.'],
+ terms:[['البادية','الصحراء وأهلها، وهواؤها صافٍ ولغتها فصيحة'],['المراضع','النساء اللاتي يُرضعن أولاد غيرهن'],['بنو سعد بن بكر','قبيلة من هوازن في ضواحي مكة']],
+ map:[{t:'رضاعة النبي ﷺ',r:[['r','الرضاعة','عادة العرب',[
+  ['y','لماذا؟','البادية\nأنجب للولد',[]],
+  ['p','المرضعة','حليمة السعدية',[['m','','بنت أبي ذؤيب\nمن بني سعد',[]]]],
+  ['b','زوجها','أبو كبشة',[['t','','قريش تنسبه إليه\nاستهزاءً',[]]]],
+  ['g','النتيجة','البركات على البيت',[['m','','أكثر من\nأربع سنوات',[]]]]]]]}],
+ imgIdea:'خيام بني سعد في البادية وغنم ترعى عند الفجر وسماء صافية (بدون وجوه)',
+ vidIdea:'فيديو قصير بالذكاء الاصطناعي: بادية خضراء، غنم وخيام، لقطات بطيئة بدون موسيقى مع عنوان مكتوب',
+ img:[],vid:'',
+ quiz:[['لماذا كانت العرب ترسل أولادها إلى البادية؟','ليكونوا أنجب وأقوى',['للتجارة','للحرب','لتعلم القراءة']],
+  ['من مرضعة النبي ﷺ في البادية؟','حليمة السعدية',['ثويبة','أم أيمن','الشفاء']],
+  ['من أي قبيلة كانت حليمة؟','بنو سعد بن بكر',['بنو زهرة','بنو عدي','بنو هاشم']],
+  ['ماذا كانت قريش تقول استهزاءً؟','ابن أبي كبشة',['ابن أبي طالب','ابن أبي لهب','ابن أبي سفيان']]]}
+];
+const app=document.getElementById('app');
+let best={};try{best=JSON.parse(localStorage.getItem('seerah'))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('seerah',JSON.stringify(best))}catch(e){}};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const plain=s=>s.replace(/[ً-ْٰ]/g,'').replace(/[أإآ]/g,'ا');
+
+function home(){
+  const done=Object.values(best).filter(v=>v>=80).length;
+  app.innerHTML=`<h1>المستوى الأول</h1><p class="small">ملخصات مبسطة ومخططات شجرية واختبار لكل فقرة</p>
+  <div class="card" style="text-align:center">أتقنت ${done} من ${S.length} فقرات<progress max="${S.length}" value="${done}" style="width:100%"></progress></div>
+  <input id="s" placeholder="ابحث برقم الفقرة أو عنوانها"><div id="l"></div>`;
+  const l=document.getElementById('l');
+  const draw=q=>{l.innerHTML=S.filter(h=>!q||String(h.n)===q||plain(h.title).includes(plain(q))).map(h=>
+    `<a class="card item" href="#/s/${h.n}"><span class="num">${h.n}</span><span style="flex:1">${h.title}</span><span>${best[h.n]>=80?'✅':best[h.n]!=null?best[h.n]+'%':''}</span></a>`).join('')};
+  document.getElementById('s').oninput=e=>draw(e.target.value.trim());draw('');
+}
+function nav(n){return `<div class="row noprint">${n>1?`<a class="btn" href="#/s/${n-1}">→ السابق</a>`:''}<a class="btn" href="#/">الفهرس</a>${n<S.length?`<a class="btn" href="#/s/${n+1}">التالي ←</a>`:''}</div>`}
+
+function media(h){
+  const yt=/^[\w-]{11}$/.test(h.vid||'');
+  const v=!h.vid?'':yt?`<iframe src="https://www.youtube-nocookie.com/embed/${h.vid}" allowfullscreen loading="lazy"></iframe>`
+    :`<video controls playsinline preload="metadata"><source src="${h.vid}" type="video/mp4"><source src="${h.vid.split('/').pop()}" type="video/mp4"><a href="${h.vid}">افتح الفيديو</a></video>`;
+  const im=h.img.map(u=>`<img src="${u}" alt="${h.title}" loading="lazy">`).join('');
+  return (im?`<div class="media">${im}</div>`:'')+(v?`<h2>الفيديو</h2><div class="media">${v}</div>`:'');
+}
+function section(h){
+  app.innerHTML=`<h1>${h.n}. ${h.title}</h1>
+  <div class="card"><ol class="pts">${h.pts.map(x=>`<li>${x}</li>`).join('')}</ol></div>
+  <p class="small noprint">✏️ اضغط على أي كلمة لتكتب عليها ملاحظة</p>
+  <h2>المخطط الشجري</h2>${mapHTML(h)}
+  ${media(h)}
+  <h2>صورة توضيحية</h2>${illus(h)}
+  <h2>معاني الكلمات</h2><div class="card"><ol class="pts">${h.terms.map(w=>`<li><b>${w[0]}</b>: ${w[1]}</li>`).join('')}</ol></div>
+  <div class="noprint"><a class="btn primary" href="#/q/${h.n}">ابدأ الاختبار</a></div>${nav(h.n)}`;
+  initMap();vidCheck();wrapWords(app,h.n);
+}
+function quiz(h){
+  const Q=shuffle(h.quiz.map(([q,right,w])=>({q,right,opts:shuffle([right,...w])})));let i=0,score=0;
+  const show=()=>{
+    if(i===Q.length){const p=Math.round(score/Q.length*100);best[h.n]=Math.max(p,best[h.n]||0);save();
+      app.innerHTML=`<div class="card" style="text-align:center"><h1>${p>=80?'أحسنت! 🎉':'راجع الفقرة وحاول مرة أخرى'}</h1><p>نتيجتك: ${score} من ${Q.length} (${p}%)</p>
+      <button class="primary" id="again">أعد الاختبار</button><a class="btn" href="#/s/${h.n}">راجع الفقرة</a>
+      ${h.n<S.length?`<a class="btn primary" href="#/s/${h.n+1}">الفقرة التالية ←</a>`:'<p>وصلت إلى آخر فقرة في المستوى الأول، بارك الله فيك</p>'}<a class="btn" href="#/">الفهرس</a></div>`;
+      document.getElementById('again').onclick=()=>quiz(h);return}
+    const q=Q[i];
+    app.innerHTML=`<p class="small">اختبار ${h.title} — سؤال ${i+1} من ${Q.length}</p><div class="card">${q.q}</div><div id="o"></div><a class="btn" href="#/s/${h.n}">رجوع للفقرة</a>`;
+    const o=document.getElementById('o');
+    q.opts.forEach(v=>{const b=document.createElement('button');b.textContent=v;o.appendChild(b);
+      b.onclick=()=>{[...o.querySelectorAll('button')].forEach(x=>{x.disabled=true;if(x.textContent===q.right)x.className='ok'});
+        if(v===q.right)score++;else b.className='no';
+        const nx=document.createElement('button');nx.className='primary';nx.textContent='التالي';nx.onclick=()=>{i++;show()};o.appendChild(nx)}})
+  };show();
+}
+/* ===== المخططات الشجرية ===== */
+function nodeHTML(n){
+  const k=n[0],p=n[1],t=n[2],c=n[3];
+  const pill=p?`<span class="pl p-${k||'t'}">${p}</span>`:'';
+  const tx=t?`<span class="tx">${t.replace(/\n/g,'<br>')}</span>`:'';
+  return `<li><div class="bx">${pill}${tx}</div>${kidsHTML(c)}</li>`;
+}
+function kidsHTML(c){return c&&c.length?`<ul>${[...c].reverse().map(nodeHTML).join('')}</ul>`:''}
+function mapHTML(h){
+  return `<div class="mapbox" id="mapbox"><button class="mclose noprint" id="mclose">✕ إغلاق</button>
+  <div class="mtools noprint"><button id="mzo">➖</button><button id="mfit">ملاءمة</button><button id="mzi">➕</button><button id="mfs">⛶ ملء الشاشة</button></div>
+  ${h.map.map(s=>`${s.t?`<div class="mt">${s.t}</div>`:''}<div class="mscroll"><div class="mz"><ul class="tr top">${[...s.r].reverse().map(nodeHTML).join('')}</ul></div></div>`).join('')}</div>`;
+}
+function initMap(){
+  const box=document.getElementById('mapbox');if(!box)return;
+  let mul=1;
+  const apply=()=>{
+    const scs=[...box.querySelectorAll('.mscroll')];let maxw=1,cw=1e9;
+    scs.forEach(sc=>{const mz=sc.querySelector('.mz');mz.style.setProperty('--z',1);mz.style.minWidth='0';maxw=Math.max(maxw,mz.scrollWidth);cw=Math.min(cw,sc.clientWidth-8)});
+    const fit=Math.max(.62,Math.min(1,cw/maxw));
+    scs.forEach(sc=>{const mz=sc.querySelector('.mz');mz.style.minWidth='';mz.style.setProperty('--z',(fit*mul).toFixed(3));sc.scrollLeft=sc.scrollWidth});
+  };
+  document.getElementById('mzi').onclick=()=>{mul=Math.min(2.2,mul*1.2);apply()};
+  document.getElementById('mzo').onclick=()=>{mul=Math.max(.5,mul/1.2);apply()};
+  document.getElementById('mfit').onclick=()=>{mul=1;apply()};
+  document.getElementById('mfs').onclick=()=>{box.classList.add('full');document.body.style.overflow='hidden';mul=1.3;apply()};
+  document.getElementById('mclose').onclick=()=>{box.classList.remove('full');document.body.style.overflow='';mul=1;apply()};
+  requestAnimationFrame(apply);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(apply);
+}
+function person(x,y,s=1,robe='#3a4a7a',o={}){
+  let g=`<g transform="translate(${x},${y}) scale(${s})"><ellipse cx="0" cy="1" rx="13" ry="2.5" fill="#0003"/><path d="M-11 0L-7 -42Q0 -48 7 -42L11 0Z" fill="${robe}"/>`;
+  if(o.arm==='up')g+=`<path d="M7 -40L19 -54" stroke="${robe}" stroke-width="5" stroke-linecap="round"/>`;
+  if(o.arm==='hold')g+=`<path d="M-7 -38L-14 -28M7 -38L14 -28" stroke="${robe}" stroke-width="5" stroke-linecap="round"/>`;
+  if(o.w)g+=`<circle cx="0" cy="-52" r="8.5" fill="${robe}"/><path d="M-10 -48Q0 -38 10 -48L12 -30L-12 -30Z" fill="${robe}" opacity=".92"/>`;
+  else{const t=o.tb||'#f4f1ea';g+=`<circle cx="0" cy="-52" r="7" fill="#e2b98f"/><ellipse cx="0" cy="-57" rx="8.6" ry="4.6" fill="${t}"/>`;if(o.beard)g+=`<ellipse cx="0" cy="-46" rx="5" ry="6" fill="#f3f0ea"/>`}
+  return g+'</g>';
+}
+const house=(x,b,w,h,c,o={})=>`<rect x="${x}" y="${b-h}" width="${w}" height="${h}" fill="${c}"/><rect x="${x}" y="${b-h}" width="${w}" height="6" fill="#0002"/><path d="M${x+w/2-9} ${b}V${b-24}a9 9 0 0 1 18 0V${b}Z" fill="#4a3426"/><rect x="${x+8}" y="${b-h+14}" width="10" height="12" fill="${o.win||'#4a3426'}"/><rect x="${x+w-18}" y="${b-h+14}" width="10" height="12" fill="${o.win||'#4a3426'}"/>`;
+function palm(x,b,h){let g=`<path d="M${x-3} ${b}Q${x+4} ${b-h/2} ${x+2} ${b-h}L${x+6} ${b-h}Q${x+9} ${b-h/2} ${x+4} ${b}Z" fill="#6b4a3a"/>`;const tx=x+4,ty=b-h,L=h*.5;
+  [-170,-140,-110,-70,-40,-10].forEach(a=>{const r=a*Math.PI/180;g+=`<path d="M${tx} ${ty}Q${tx+Math.cos(r)*L*.6} ${ty+Math.sin(r)*L*.7-4} ${tx+Math.cos(r)*L} ${ty+L*.35+Math.sin(r)*L*.2}" stroke="#2e7d3a" stroke-width="4.5" fill="none" stroke-linecap="round"/>`});return g}
+const camel=(x,b,s,d,c='#7a5636')=>`<g transform="translate(${x},${b}) scale(${d*s},${s})"><ellipse cy="1" rx="40" ry="3" fill="#0003"/><ellipse cx="0" cy="-34" rx="34" ry="15" fill="${c}"/><ellipse cx="-6" cy="-50" rx="9" ry="10" fill="${c}"/><path d="M26 -38Q40 -52 38 -70L46 -70Q50 -48 34 -26Z" fill="${c}"/><ellipse cx="47" cy="-72" rx="10" ry="5" fill="${c}"/><path d="M-22 -22V0M-10 -22V0M12 -22V0M24 -22V0" stroke="${c}" stroke-width="4.5"/><rect x="-22" y="-56" width="36" height="14" rx="4" fill="#a04a3a"/><rect x="-22" y="-44" width="36" height="3" fill="#e8c26a"/></g>`;
+const donkey=(x,b,s,d,robe)=>`<g transform="translate(${x},${b}) scale(${d*s},${s})"><ellipse cy="1" rx="26" ry="3" fill="#0003"/><ellipse cy="-24" rx="22" ry="10" fill="#8a8479"/><path d="M16 -28L24 -42L31 -40L26 -22Z" fill="#8a8479"/><ellipse cx="30" cy="-42" rx="8" ry="4.5" fill="#8a8479"/><path d="M26 -46L28 -54L31 -46Z" fill="#8a8479"/><path d="M-14 -16V0M-6 -16V0M8 -16V0M16 -16V0" stroke="#8a8479" stroke-width="4"/>${person(-2,-26,.8,robe,{w:1})}</g>`;
+const elephant=(x,b,s,d)=>`<g transform="translate(${x},${b}) scale(${d*s},${s})" fill="#3d3a46"><ellipse cy="-28" rx="26" ry="17"/><circle cx="28" cy="-36" r="12"/><ellipse cx="21" cy="-34" rx="8" ry="11" fill="#2d2a36"/><path d="M36 -30Q46 -16 40 -2L45 -2Q54 -18 44 -34Z"/><path d="M-18 -14V0M-8 -14V0M8 -14V0M18 -14V0" stroke="#3d3a46" stroke-width="7"/></g>`;
+const birds=(x,y)=>[0,14,28].map(i=>`<path d="M${x+i} ${y+i/3}q4 -5 8 0q4 -5 8 0" stroke="#33304a" fill="none" stroke-width="2"/>`).join('');
+const tent=(x,b,w,h,c)=>`<path d="M${x} ${b}L${x+w/2} ${b-h}L${x+w} ${b}Z" fill="${c}"/><path d="M${x+w*.38} ${b}L${x+w/2} ${b-h*.55}L${x+w*.62} ${b}Z" fill="#2a1e18"/>`;
+const sheep=(x,b,s)=>`<g transform="translate(${x},${b}) scale(${s})"><ellipse cy="-9" rx="12" ry="8" fill="#f6f4ec"/><circle cx="12" cy="-12" r="4.5" fill="#3a2f2a"/><path d="M-5 -2V3M5 -2V3" stroke="#3a2f2a" stroke-width="2.5"/></g>`;
+const kaabaS=(x,b,s)=>`<g transform="translate(${x},${b}) scale(${s})"><rect x="-22" y="-52" width="44" height="52" fill="#1c1a20"/><rect x="-22" y="-40" width="44" height="4" fill="#c8a546"/><rect x="-5" y="-26" width="10" height="26" fill="#c8a546"/></g>`;
+const grave=(x,b)=>`<ellipse cx="${x}" cy="${b}" rx="36" ry="9" fill="#b08d63"/><rect x="${x-3}" y="${b-24}" width="6" height="22" rx="2" fill="#8c7a66"/><rect x="${x-14}" y="${b-5}" width="28" height="4" rx="2" fill="#8c7a66"/>`;
+const cloud=(x,y)=>`<g fill="#fff" opacity=".95"><ellipse cx="${x}" cy="${y}" rx="26" ry="11"/><ellipse cx="${x+18}" cy="${y-8}" rx="18" ry="11"/><ellipse cx="${x-16}" cy="${y-6}" rx="15" ry="9"/></g><g stroke="#4a8ad0" stroke-width="2" stroke-linecap="round">${[-20,-8,4,16,28].map(i=>`<path d="M${x+i} ${y+14}l-3 10M${x+i+6} ${y+28}l-3 10"/>`).join('')}</g>`;
+const bundle=(x,y)=>`<g transform="translate(${x},${y}) rotate(-8)"><rect x="-15" y="-7" width="30" height="14" rx="7" fill="#f7f1e3"/><rect x="-2" y="-7" width="4" height="14" fill="#c9a24a"/></g>`;
+const mt=(y,c,k)=>`<path d="M0 210V${y}Q60 ${y-k} 120 ${y-6}T240 ${y-4}T360 ${y-k/2}V210Z" fill="${c}"/>`;
+const gr=(y,c)=>`<rect y="${y}" width="360" height="${210-y}" fill="${c}"/>`;
+const sun=(x,y,r,c='#fff1b0')=>`<circle cx="${x}" cy="${y}" r="${r*2}" fill="${c}" opacity=".3"/><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+const SC={
+2:()=>[
+ [sun(300,36,15)+mt(138,'#e3cba3',12)+mt(150,'#d3b080',8)+gr(150,'#e3c08e')+palm(28,152,64)+palm(336,152,72)+house(196,156,112,64,'#d9ae78')+person(252,158,1.05,'#6a4a8a',{w:1})+person(72,166,1.12,'#6b5a3a',{beard:1,tb:'#e8e4da'})+person(120,166,1.12,'#2f4b7c'),'زواج عبد الله من آمنة'],
+ [sun(80,128,22,'#fff0a8')+mt(130,'#e8a06a',10)+mt(146,'#cf8a5c',8)+gr(150,'#dfae78')+house(300,156,26,24,'#d9ae78')+house(328,156,26,32,'#c99b68')+kaabaS(280,156,.5)+camel(240,168,.72,-1)+camel(178,168,.72,-1)+camel(116,168,.72,-1)+person(54,168,1.1,'#2f4b7c'),'سفر عبد الله بتجارة إلى الشام'],
+ [mt(135,'#7b5a8a',10)+gr(148,'#c89a6a')+palm(24,160,86)+palm(52,164,70)+palm(336,160,90)+house(100,160,88,56,'#d6a974')+grave(250,168)+person(206,168,1,'#3a3a5a')+person(298,168,1,'#3a3a5a'),'توفي بالمدينة ودُفن عند أخواله']],
+3:()=>[
+ [[[40,24],[120,14],[200,30],[300,18],[250,50],[80,60]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="1.6" fill="#fff"/>`).join('')+sun(120,140,24,'#ffe8a0')+mt(128,'#5d4a8a',10)+mt(146,'#7a5a7a',8)+gr(150,'#c9a070')+house(196,156,28,28,'#cfa070')+house(300,156,30,34,'#c49568')+kaabaS(262,156,.55)+elephant(26,158,.5,1)+elephant(60,162,.55,1)+birds(78,46)+birds(104,70)+birds(52,82),'فجر الإثنين ٩ ربيع الأول عام الفيل'],
+ [mt(120,'#4b4580',16)+gr(150,'#b98e66')+house(14,158,52,40,'#b8895e')+house(300,158,50,44,'#b8895e')+'<circle cx="180" cy="128" r="76" fill="url(#gl)"/>'+house(130,162,100,70,'#d6a974',{win:'#ffd36a'})+person(252,166,1.1,'#7a3f5a',{w:1,arm:'hold'})+person(96,166,1.1,'#4a6a8a',{w:1}),'ولادته في دار أبي طالب بشعب بني هاشم'],
+ [sun(300,34,18)+mt(140,'#d9c3a0',10)+gr(152,'#e3c08e')+house(216,160,124,72,'#d6a974')+person(284,162,1.05,'#7a3f5a',{w:1})+person(110,168,1.25,'#5a4a30',{arm:'up',beard:1,tb:'#e8e4da'})+'<rect x="40" y="14" width="140" height="48" rx="12" fill="#fff7e0" stroke="#b8953f" stroke-width="3"/><text x="110" y="49" text-anchor="middle" font-size="28" font-weight="700" fill="#4a3a7c">محمد</text>','فرح جدّه عبد المطلب وسمّاه محمداً']],
+4:()=>[
+ [sun(40,34,15)+mt(136,'#e0c9a0',10)+gr(148,'#e6c694')+kaabaS(250,156,.55)+house(274,158,38,34,'#d6a974')+house(318,158,36,44,'#c99b68')+donkey(70,168,.95,1,'#6a4a8a')+donkey(160,170,.95,1,'#3f7a5a'),'نساء بني سعد يطلبن الرضّع في مكة'],
+ [gr(150,'#e3c08e')+mt(140,'#d8c39e',8)+house(8,158,100,64,'#d6a974')+person(158,166,1.15,'#6a4a8a',{w:1,arm:'hold'})+person(204,166,1.15,'#3f7a5a',{w:1,arm:'hold'})+bundle(181,140)+person(262,168,1.1,'#7a5a3a',{tb:'#c9b27a'}),'تتسلّمه حليمة بنت أبي ذؤيب'],
+ [sun(310,32,16,'#fff4b0')+cloud(80,34)+mt(132,'#a9d09a',10)+mt(146,'#8fbd62',8)+gr(150,'#9fcc6a')+tent(20,162,90,56,'#6b4a36')+tent(104,166,80,48,'#7a5640')+[0,1,2,3,4].map(i=>sheep(200+i*30,160,1.1)).join('')+[0,1,2,3,4].map(i=>sheep(212+i*30,174,1.1)).join(''),'نزلت البركات على بيتها في البادية']]};
+function panel(i,g,inner,cap,n){return `<g transform="translate(0,${8+i*218})"><g clip-path="url(#cp)"><rect width="360" height="210" fill="url(#g${g})"/>${inner}<rect y="176" width="360" height="34" fill="#4a3a7c" opacity=".92"/><text x="180" y="198" text-anchor="middle" font-size="15.5" fill="#fff" font-weight="700">${cap}</text></g><circle cx="336" cy="26" r="14" fill="#b8953f" stroke="#fff" stroke-width="2"/><text x="336" y="32" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">${n}</text><rect width="360" height="210" fill="none" stroke="#b8953f" stroke-width="3" rx="6"/></g>`}
+function comic(n){
+  const G={2:[['#bfe3f5','#fff3d6'],['#f7a15d','#ffe3a8'],['#5b4a8f','#f3a46b']],3:[['#27306b','#f3a56b'],['#3a3f7a','#e9a67a'],['#9fd0f0','#fff0c8']],4:[['#b7e0f7','#fff0cf'],['#bfe3f5','#fff1d0'],['#7fc4ee','#e8f7d8']]}[n];
+  return `<svg class="tree" viewBox="0 0 360 662"><defs><clipPath id="cp"><rect width="360" height="210" rx="6"/></clipPath>${G.map((g,i)=>`<linearGradient id="g${'abc'[i]}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${g[0]}"/><stop offset="1" stop-color="${g[1]}"/></linearGradient>`).join('')}<radialGradient id="gl"><stop offset="0" stop-color="#ffd27a" stop-opacity=".95"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs><rect width="360" height="662" rx="8" style="fill:var(--bg)"/>${SC[n]().map((p,i)=>panel(i,'abc'[i],p[0],p[1],'١٢٣'[i])).join('')}</svg>`;
+}
+function illus(h){return h.tree?treeSVG():comic(h.n)}
+/* ===== الملاحظات على الكلمات ===== */
+let notes={};try{notes=JSON.parse(localStorage.getItem('seerah-notes'))||{}}catch(e){}
+const saveN=()=>{try{localStorage.setItem('seerah-notes',JSON.stringify(notes))}catch(e){}};
+let pop=null;
+const closeNote=()=>{if(pop){pop.remove();pop=null}};
+function wrapWords(root,n){
+  const occ={};
+  const walk=el=>[...el.childNodes].forEach(c=>{
+    if(c.nodeType===3){
+      if(!c.textContent.trim())return;
+      const f=document.createDocumentFragment();
+      c.textContent.split(/(\s+)/).forEach(t=>{
+        if(!t.trim()){f.appendChild(document.createTextNode(t));return}
+        const k=plain(t).replace(/[^\p{L}\p{N}]/gu,'')||t;occ[k]=(occ[k]||0)+1;const key=n+'|'+k+'|'+occ[k];
+        const sp=document.createElement('span');sp.className='w'+(notes[key]?' hasn':'');sp.dataset.k=key;sp.textContent=t;f.appendChild(sp);
+      });
+      c.replaceWith(f);
+    }else if(c.nodeType===1)walk(c);
+  });
+  root.querySelectorAll('.pts').forEach(walk);
+}
+function openNote(sp){
+  closeNote();const key=sp.dataset.k;
+  pop=document.createElement('div');pop.className='npop';
+  pop.innerHTML=`<b>ملاحظة على «${sp.textContent}»</b><textarea rows="3" placeholder="اكتب ملاحظتك هنا"></textarea><div class="row"><button class="primary" data-a="ok">حفظ</button><button data-a="del">حذف</button></div>`;
+  document.body.appendChild(pop);
+  const ta=pop.querySelector('textarea');ta.value=notes[key]||'';
+  const r=sp.getBoundingClientRect(),w=Math.min(300,innerWidth-24);pop.style.width=w+'px';
+  pop.style.left=Math.min(Math.max(12,r.left+r.width/2-w/2),innerWidth-w-12)+scrollX+'px';
+  let top=r.top-pop.offsetHeight-8;if(top<8)top=r.bottom+8;pop.style.top=top+scrollY+'px';
+  const upd=()=>{const v=ta.value.trim();if(v)notes[key]=v;else delete notes[key];saveN();
+    document.querySelectorAll('.w').forEach(x=>{if(x.dataset.k===key)x.classList.toggle('hasn',!!notes[key])})};
+  ta.oninput=upd;
+  pop.querySelector('[data-a=ok]').onclick=closeNote;
+  pop.querySelector('[data-a=del]').onclick=()=>{ta.value='';upd();closeNote()};
+  if(!notes[key])ta.focus();
+}
+document.addEventListener('click',e=>{
+  const w=e.target.closest&&e.target.closest('.w');
+  if(w){openNote(w);return}
+  if(pop&&!pop.contains(e.target))closeNote();
+});
+
+function treeSVG(){
+  const N=['إسماعيل ﷺ','عدنان','فِهر (قريش)','قُصيّ','عبد مناف','هاشم','عبد المطلب','عبد الله'];
+  const B=[[0,1,'١ العدنانية','#e6def7'],[2,3,'٢ قريش','#f5ead0'],[4,7,'٣ بنو عبد مناف','#dce4f6']];
+  const sp=72,y0=712,cy=i=>y0-i*sp;
+  let o='<svg class="tree" viewBox="0 0 360 800" xmlns="http://www.w3.org/2000/svg">';
+  B.forEach(b=>{const t=cy(b[1])-44,e=cy(b[0])+40;o+=`<rect x="0" y="${t}" width="360" height="${e-t}" fill="${b[3]}" opacity=".75"/><text x="350" y="${t+17}" font-size="14" fill="#5b4a85" font-weight="700">المرحلة ${b[2]}</text>`});
+  o+='<ellipse cx="180" cy="770" rx="150" ry="22" fill="#8a6a4a" opacity=".5"/><path d="M165 750C120 760 90 775 60 772M195 750C240 760 270 775 300 772" stroke="#6b4a3a" stroke-width="8" fill="none" stroke-linecap="round"/>';
+  o+='<polygon points="162,760 198,760 190,120 170,120" fill="#6b4a3a"/>';
+  N.forEach((n,i)=>{const y=cy(i),L=i%2===0,x=L?20:210;
+    o+=`<line x1="180" y1="${y}" x2="${L?150:210}" y2="${y}" stroke="#6b4a3a" stroke-width="7" stroke-linecap="round"/><rect x="${x}" y="${y-18}" width="130" height="36" rx="18" style="fill:var(--card)" stroke="#b8953f" stroke-width="2"/><text x="${x+65}" y="${y+6}" text-anchor="middle" font-size="18" font-weight="700" style="fill:var(--tx)">${n}</text>`});
+  o+='<circle cx="180" cy="92" r="48" fill="#6a58a8"/><circle cx="128" cy="112" r="34" fill="#7b68b8"/><circle cx="232" cy="112" r="34" fill="#7b68b8"/><circle cx="180" cy="70" r="30" fill="#8b78c9"/><text x="180" y="100" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">محمد ﷺ</text>';
+  o+='<line x1="180" y1="44" x2="180" y2="30" stroke="#b8953f" stroke-width="2" stroke-dasharray="4 3"/><rect x="90" y="2" width="180" height="30" rx="15" style="fill:var(--card)" stroke="#b8953f" stroke-width="2"/><text x="180" y="23" text-anchor="middle" font-size="16" style="fill:var(--tx)">الأم: آمنة بنت وهب</text></svg>';
+  return o;
+}
+function vidCheck(){
+  document.querySelectorAll('.media video').forEach(v=>{
+    const src=v.querySelectorAll('source'),last=src[src.length-1];if(!last)return;
+    last.addEventListener('error',()=>v.insertAdjacentHTML('afterend','<div class="ph">⚠️ تعذّر تحميل الفيديو. تأكد أن الملف مرفوع بجانب index.html أو داخل مجلد videos باسم: '+src[0].getAttribute('src').split('/').pop()+'</div>'));
+  });
+}
+function route(){
+  document.body.style.overflow='';
+  const m=location.hash.match(/^#\/([sq])\/(\d+)$/),h=m&&S[m[2]-1];
+  if(!h)home();else m[1]==='s'?section(h):quiz(h);
+  scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
